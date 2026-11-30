@@ -1,0 +1,18 @@
+# Geheimnisse nie committen
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+credentials*.json
+service-account*.json
+secrets.*
+*.secret
+
+# Abhängigkeiten und Systemdateien
+node_modules/
+.DS_Store
+Thumbs.db
